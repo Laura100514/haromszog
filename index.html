@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Háromszögek – Gimnáziumi geometria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="container">
+        <h1>Háromszögek – Gimnáziumi geometria</h1>
+        <p>Összefoglaló a háromszögek legfontosabb fogalmairól, tételeiről és képleteiről.</p>
+        <nav>
+            <a href="#alapfogalmak">Alapfogalmak</a>
+            <a href="#fajtai">Háromszögek fajtái</a>
+            <a href="#szogek-oldalak">Szögek és oldalak kapcsolata</a>
+            <a href="#terulet-kerulet">Terület és kerület</a>
+            <a href="#specialis">Speciális vonalak</a>
+            <a href="#tetel">Fontos tételek</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section id="alapfogalmak" class="card">
+        <h2>Alapfogalmak</h2>
+        <p>
+            A <strong>háromszög</strong> egy olyan sokszög, amelynek három oldala és három csúcsa van.
+            Jelölés: a csúcsok általában <strong>A, B, C</strong>, az oldalak pedig a velük szemben lévő
+            kisbetűk: <strong>a, b, c</strong>.
+        </p>
+        <ul>
+            <li><strong>Csúcs:</strong> a háromszög sarkai (A, B, C).</li>
+            <li><strong>Oldal:</strong> a csúcsokat összekötő szakaszok (a, b, c).</li>
+            <li><strong>Belső szög:</strong> az oldalak által bezárt szög (α, β, γ).</li>
+        </ul>
+        <p>
+            Alapszabály: a háromszög belső szögeinek összege mindig <strong>180°</strong>.
+        </p>
+    </section>
+
+    <section id="fajtai" class="card">
+        <h2>Háromszögek fajtái</h2>
+
+        <h3>Oldalak szerint</h3>
+        <ul>
+            <li><strong>Általános (scalene):</strong> mindhárom oldal különböző hosszú.</li>
+            <li><strong>Egyenlő szárú:</strong> két oldal egyenlő hosszú, a hozzájuk tartozó szögek is egyenlők.</li>
+            <li><strong>Egyenlő oldalú:</strong> mindhárom oldal egyenlő, minden szög 60°.</li>
+        </ul>
+
+        <h3>Szögek szerint</h3>
+        <ul>
+            <li><strong>Hegyes szögű:</strong> minden belső szög kisebb, mint 90°.</li>
+            <li><strong>Derékszögű:</strong> van egy 90°-os szög.</li>
+            <li><strong>Tompaszögű:</strong> van egy szög, ami nagyobb, mint 90°.</li>
+        </ul>
+    </section>
+
+    <section id="szogek-oldalak" class="card">
+        <h2>Szögek és oldalak kapcsolata</h2>
+        <p>
+            Egy háromszögben a <strong>nagyobb szöggel szemben nagyobb oldal</strong> van, és fordítva.
+        </p>
+
+        <h3>Háromszög-egyenlőtlenség</h3>
+        <p>
+            Bármely két oldal összege nagyobb a harmadik oldalnál:
+        </p>
+        <ul>
+            <li><strong>a + b &gt; c</strong></li>
+            <li><strong>a + c &gt; b</strong></li>
+            <li><strong>b + c &gt; a</strong></li>
+        </ul>
+
+        <h3>Pitagorasz-tétel (derékszögű háromszög)</h3>
+        <p>
+            Ha a derékszögű háromszög befogói: <strong>a</strong> és <strong>b</strong>, az átfogó: <strong>c</strong>, akkor:
+        </p>
+        <p class="formula">
+            \( a^2 + b^2 = c^2 \)
+        </p>
+
+        <h3>Színusz-tétel</h3>
+        <p>
+            Tetszőleges háromszögben:
+        </p>
+        <p class="formula">
+            \( \dfrac{a}{\sin \alpha} = \dfrac{b}{\sin \beta} = \dfrac{c}{\sin \gamma} \)
+        </p>
+
+        <h3>Koszinusz-tétel</h3>
+        <p>
+            Ha ismerünk két oldalt és a közbezárt szöget, akkor a harmadik oldal:
+        </p>
+        <p class="formula">
+            \( a^2 = b^2 + c^2 - 2bc \cos \alpha \)
+        </p>
+        <p>
+            Hasonlóan írható fel <strong>b</strong>-re és <strong>c</strong>-re is.
+        </p>
+    </section>
+
+    <section id="terulet-kerulet" class="card">
+        <h2>Terület és kerület</h2>
+
+        <h3>Kerület</h3>
+        <p>
+            A háromszög kerülete az oldalak összege:
+        </p>
+        <p class="formula">
+            \( K = a + b + c \)
+        </p>
+
+        <h3>Terület – alap × magasság</h3>
+        <p>
+            Ha az <strong>a</strong> oldalhoz tartozó magasság <strong>m<sub>a</sub></strong>, akkor:
+        </p>
+        <p class="formula">
+            \( T = \dfrac{a \cdot m_a}{2} \)
+        </p>
+
+        <h3>Terület – szög segítségével</h3>
+        <p>
+            Ha két oldal és a közbezárt szög ismert:
+        </p>
+        <p class="formula">
+            \( T = \dfrac{1}{2}ab \sin \gamma \)
+        </p>
+
+        <h3>Terület – Hérón-képlet</h3>
+        <p>
+            Ha csak az oldalak hosszát ismerjük, először számoljuk a félkerületet:
+        </p>
+        <p class="formula">
+            \( s = \dfrac{a + b + c}{2} \)
+        </p>
+        <p>
+            Ekkor a terület:
+        </p>
+        <p class="formula">
+            \( T = \sqrt{s(s-a)(s-b)(s-c)} \)
+        </p>
+    </section>
+
+    <section id="specialis" class="card">
+        <h2>Speciális vonalak a háromszögben</h2>
+
+        <h3>Magasságvonal</h3>
+        <p>
+            A csúcsból az ellenoldalra (vagy annak meghosszabbítására) bocsátott merőleges szakasz.
+            A három magasság egy pontban metszi egymást: ez a <strong>magasságpont</strong>.
+        </p>
+
+        <h3>Súlyvonal</h3>
+        <p>
+            A csúcsot az ellenoldal felezőpontjával összekötő szakasz. A három súlyvonal
+            egy pontban metszi egymást: ez a <strong>súlypont</strong>, amely a háromszög
+            “tömegközéppontja”.
+        </p>
+
+        <h3>Szögfelező</h3>
+        <p>
+            A csúcsnál lévő szöget két egyenlő részre osztó félegyenes. A három belső szögfelező
+            egy pontban metszi egymást: ez a <strong>beírt kör középpontja</strong>.
+        </p>
+
+        <h3>Oldalfelező merőleges</h3>
+        <p>
+            Egy oldal felezőpontján áthaladó, arra merőleges egyenes. A három oldalfelező
+            merőleges egy pontban metszi egymást: ez a <strong>körülírt kör középpontja</strong>.
+        </p>
+    </section>
+
+    <section id="tetel" class="card">
+        <h2>Fontos tételek röviden</h2>
+        <ul>
+            <li><strong>Belső szögek összege:</strong> α + β + γ = 180°.</li>
+            <li><strong>Pitagorasz-tétel:</strong> derékszögű háromszögben \( a^2 + b^2 = c^2 \).</li>
+            <li><strong>Színusz-tétel:</strong> \( \dfrac{a}{\sin \alpha} = \dfrac{b}{\sin \beta} = \dfrac{c}{\sin \gamma} \).</li>
+            <li><strong>Koszinusz-tétel:</strong> \( a^2 = b^2 + c^2 - 2bc \cos \alpha \).</li>
+            <li><strong>Hérón-képlet:</strong> \( T = \sqrt{s(s-a)(s-b)(s-c)} \).</li>
+        </ul>
+        <p>
+            Ha szeretnéd, ezeket a részeket külön példákkal is ki tudjuk bővíteni, lépésről lépésre megoldott feladatokkal.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>Gimnáziumi matematika – Háromszögek összefoglaló</p>
+    </div>
+</footer>
+</body>
+</html>
